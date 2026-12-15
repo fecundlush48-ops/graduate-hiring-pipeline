@@ -1,0 +1,4 @@
+- [x] GitHub portfolio and live project links verify
+- [ ] Recruiter screening pitch and elevator summary finalized
+- [ ] Live coding and architecture mock round passed
+- [ ] Offer review and onboarding documents submitted
